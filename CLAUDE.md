@@ -22,7 +22,7 @@
 | `_pages/about.md` | 首页个人简介；frontmatter 中的 `profile.more_info` 是办公室与邮箱 | 偶尔 |
 | `_layouts/about.liquid` | 首页的 **Teaching / Honors / Professional Services** 三段写死在这个布局文件里（不在 about.md）；课程按课程名合并、年份列在后面；论文奖也要同步加进 Honors | 偶尔 |
 | `_data/coauthorss.yml` | 合作者主页链接（见"已知问题"） | 偶尔 |
-| `_config.yml` | 站点配置：`announcements.limit: 12`（首页 News 条数）、`scholar`（bib 渲染）、`exclude` 列表 | 仅在明确要求时 |
+| `_config.yml` | 站点配置：`announcements.limit: 15`（首页 News 条数）、`scholar`（bib 渲染）、`exclude` 列表 | 仅在明确要求时 |
 | `_layouts/`、`_includes/`、`_sass/`、`_plugins/`、`assets/css`、`assets/js` | 模板机制 | 不动 |
 | `.github/workflows/` | CI 与部署 | 不动 |
 | `_posts/`、`_data/cv.yml`、`_data/repositories.yml`、`_data/venues.yml`、`assets/img/publication_preview/` | 模板样例，未使用 | 不动 |
@@ -70,7 +70,7 @@
 ### 3.3 Team（`_pages/Team.md`）
 
 - 手写 HTML，分组依次为 Faculty / Ph.D. Students / Master Students / Undergraduate Students / Students Previously Mentored。
-- 每位成员一个 `col-lg-6` 卡片（两列布局）：照片 `/assets/img/<拼音全名>.jpg`（暂无照片用 `default.jpg`）、姓名加粗、入学时间（如 `Joined in 2023 Fall`）、本科院校（如 `B.S. Sichuan University`）。新增成员复制相邻卡片改内容即可；毕业或离组的成员移到最后一组，按原样式补去向。
+- 每位成员一个 `col-lg-6` 卡片（两列布局）：照片 `/assets/img/<拼音全名>.jpg`（暂无照片用 `default.jpg`）、姓名加粗、入学时间（如 `Joined in 2023 Fall`；尚未入学的写 `To join in 2027 Fall`）、本科院校（如 `B.S. Sichuan University`）。新增成员复制相邻卡片改内容即可；毕业或离组的成员移到最后一组，按原样式补去向。
 - 照片尽量接近正方形，控制在 200 KB 以内。
 
 ### 3.4 About（`_pages/about.md`）

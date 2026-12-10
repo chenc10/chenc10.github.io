@@ -124,6 +124,18 @@ We are dedicated to comprehending and exercising the intriguing system-designing
                 </div>
             </div>
         </div>
+        <div class="col-lg-6 mt-1 mb-4 mt-md-1">
+            <div class="row">
+                <div class="col-sm-3 col-lg-4 col-4 mt-1 mt-md-1">
+                    <img class="img-fluid rounded" src="/assets/img/tangyurun.jpg" width="130px" alt="" title=""/>
+                </div>
+                <div class="col-sm-9 col-lg-8 col-8 mt-1 mt-md-1">
+                    <h4><b>Yurun Tang</b></h4>
+                    <span>To join in 2027 Fall</span> <br />
+                    <span>B.S. Jilin University</span> <br />
+                </div>
+            </div>
+        </div>
     </div>
 </div>
 
@@ -248,6 +260,30 @@ We are dedicated to comprehending and exercising the intriguing system-designing
                 </div>
             </div>
         </div>
+        <div class="col-lg-6 mt-1 mb-4 mt-md-1">
+            <div class="row">
+                <div class="col-sm-3 col-lg-4 col-4 mt-1 mt-md-1">
+                    <img class="img-fluid rounded" src="/assets/img/zhengdawei.jpg" width="130px" alt="" title=""/>
+                </div>
+                <div class="col-sm-9 col-lg-8 col-8 mt-1 mt-md-1">
+                    <h4><b>Dawei Zheng</b></h4>
+                    <span>To join in 2027 Fall</span> <br />
+                    <span>B.S. Sun Yat-sen University</span> <br />
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 mt-1 mb-4 mt-md-1">
+            <div class="row">
+                <div class="col-sm-3 col-lg-4 col-4 mt-1 mt-md-1">
+                    <img class="img-fluid rounded" src="/assets/img/shenrui.jpg" width="130px" alt="" title=""/>
+                </div>
+                <div class="col-sm-9 col-lg-8 col-8 mt-1 mt-md-1">
+                    <h4><b>Rui Shen</b></h4>
+                    <span>To join in 2027 Fall</span> <br />
+                    <span>B.S. Shanghai Jiao Tong University</span> <br />
+                </div>
+            </div>
+        </div>
     </div>
 </div>
 <br />
@@ -326,19 +362,6 @@ We are dedicated to comprehending and exercising the intriguing system-designing
         <div class="col-lg-6 mt-1 mb-4 mt-md-1">
             <div class="row">
                 <div class="col-sm-3 col-lg-4 col-4 mt-1 mt-md-1">
-                    <img class="img-fluid rounded" src="/assets/img/wuzenan.jpg" width="130px" alt="" title=""/>
-                </div>
-                <div class="col-sm-9 col-lg-8 col-8 mt-1 mt-md-1">
-                    <h4><b>Zenan Wu</b></h4>
-                    <span>John Class-2024</span><br />
-                    <span>Joined in 2026 Spring</span><br />
-                    <br />
-                </div>
-            </div>
-        </div>
-        <div class="col-lg-6 mt-1 mb-4 mt-md-1">
-            <div class="row">
-                <div class="col-sm-3 col-lg-4 col-4 mt-1 mt-md-1">
                     <img class="img-fluid rounded" src="/assets/img/litianao.jpg" width="130px" alt="" title=""/>
                 </div>
                 <div class="col-sm-9 col-lg-8 col-8 mt-1 mt-md-1">
@@ -371,6 +394,19 @@ We are dedicated to comprehending and exercising the intriguing system-designing
                     <h4><b>Renshu Ge</b></h4>
                     <span>ACM Class-2024</span><br />
                     <span>Joined in 2026 Summer</span><br />
+                    <br />
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 mt-1 mb-4 mt-md-1">
+            <div class="row">
+                <div class="col-sm-3 col-lg-4 col-4 mt-1 mt-md-1">
+                    <img class="img-fluid rounded" src="/assets/img/zhaoruicheng.jpg" width="130px" alt="" title=""/>
+                </div>
+                <div class="col-sm-9 col-lg-8 col-8 mt-1 mt-md-1">
+                    <h4><b>Ruicheng Zhao</b></h4>
+                    <span>ACM Class-2025</span><br />
+                    <span>Joined in 2026 Fall</span><br />
                     <br />
                 </div>
             </div>
