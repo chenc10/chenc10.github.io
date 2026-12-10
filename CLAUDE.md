@@ -7,7 +7,7 @@
 - **线上地址**：https://chenc10.github.io
 - **源码分支**：`master`。push 到 `master` 后，GitHub Actions 工作流 `Deploy site`（`.github/workflows/deploy.yml`）自动执行 `jekyll build`，并把 `_site/` 发布到 `gh-pages` 分支，通常 1–3 分钟后线上生效。
 - **触发条件**：工作流只在改动 `assets/**`、`*.bib`、`*.md`、`*.yml`、`*.html`、`*.liquid`、`*.js`、`Gemfile` 时触发；`README.md` / `FAQ.md` / `INSTALL.md` / `CONTRIBUTING.md` 的改动不会触发部署。
-- **页面**：About（首页 `/`，`_pages/about.md`）、Publications（`/publications/`，由 `_bibliography/papers.bib` 经 jekyll-scholar 生成，分 **Preprints**（`abbr={Arxiv}` 的条目，平铺不分年）与 **Refereed Papers**（其余条目，按年分组）两栏，见 `_pages/publications.md` 里的两个 `{% bibliography --query ... %}`）、Team（`/team/`，`_pages/Team.md`）、News 全量页（`/news/`，不在导航栏；首页只显示最近 12 条）。
+- **页面**：About（首页 `/`，`_pages/about.md`）、Publications（`/publications/`，由 `_bibliography/papers.bib` 经 jekyll-scholar 生成，分 **Preprints**（`abbr={Arxiv}` 的条目，平铺不分年）与 **Refereed Papers**（其余条目，按年分组）两栏，见 `_pages/publications.md` 里的两个 `{% bibliography --query ... %}`）、Team（`/team/`，`_pages/Team.md`）、News 全量页（`/news/`，不在导航栏；首页只显示最近 15 条）。
 - **未启用的模板功能**：博客（`_posts/`）、CV 页（`_data/cv.yml`）、Projects、Repositories、首页精选论文区块（`selected_papers: false`）。这些位置的内容是模板自带样例，不需要维护，也不要删除。
 
 ## 2. 目录速查
@@ -47,7 +47,7 @@
   - 学生一作论文录用："One paper on <topic> is accepted by <VENUE YEAR>. Congratulations to <Name>!"
   - 有系统名或合作论文："The <System> work, which <one-line description>, is accepted by <VENUE YEAR>."（合作论文不写 Congratulations）
   - 获奖、基金、arXiv 发布等同样用一句话说清。
-- 首页 News 区块按 `date` 倒序显示**全部**条目，放在一个 520px 高（默认可见约 10 条）、可滚动的框里（`_config.yml` 中 `announcements.scrollable: true`、`limit` 留空；高度写在 `_includes/news.liquid`，细滚动条样式在 `_sass/_base.scss` 末尾）；全量列表页仍是 `/news/`。
+- 首页 News 区块按 `date` 倒序显示最近 **15** 条，不加滚动条；标题写作 `News (more...)`，其中 (more...) 链接到全量列表页 `/news/`（`_config.yml` 中 `announcements.scrollable: false`、`limit: 15`；标题在 `_layouts/about.liquid`）。2026-09-28 至 2026-12-10 曾改为"全部条目＋520px 滚动框"，2026-12-10 按他要求改回现状；滚动框的样式仍留在 `_includes/news.liquid`（仅 scrollable 为 true 时生效）和 `_sass/_base.scss` 末尾，需要时把 scrollable 改回 true、limit 留空即可恢复。
 
 ### 3.2 Publications（`_bibliography/papers.bib`）
 
