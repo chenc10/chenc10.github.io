@@ -55,7 +55,7 @@
   abstract={Efficient LLM inference scheduling is crucial for user experience. However, LLM inferences exhibit remarkable demand uncertainty (with unknown output length beforehand) and hybridity (being both compute and memory intensive). Existing LLM schedulers rely on simple heuristics or focus purely on compute resource, suffering suboptimal performance. In this work, we propose SageSched, an efficient LLM scheduler that properly handles demand uncertainty and hybridity of inference workloads. SageSched combines prompt contents with the past inference results to predict output-length distribution in a light-weight and also accurate manner. Meanwhile, it models the true service cost of an inference request with both compute and memory aspects considered. Finally, SageSched employs an uncertainty-aware scheduling policy that can yield the best overall efficiency given the request cost distributions. Testbed experiments over diverse setups confirm that SageSched can attain an efficiency improvement of over 28.7\%.},
   author={Gan, Zhenghao and Bao, Yichen and Liu, Yifei and Chen*, Chen and Chen, Quan and Guo, Minyi},
   booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-  pdf={2026_arxiv_sagesched.pdf},
+  pdf={2026_neurips_sagesched.pdf},
   year={2026},
 }
 
@@ -65,7 +65,7 @@
   abstract={LLM agents, which often comprise parallel inference tasks, are commonly adopted to solve real-world problems. When serving such task-parallel LLM agents in shared GPU servers, the scheduler is expected to attain fast agent completion with guaranteed worst-case performance. For that objective, our insight is to selectively pampering agents based on their completion order under idealized fair-sharing. We design Justitia, a fair and also efficient scheduler for task-parallel LLM agents. Noticing that memory is prevalently a bottleneck in LLM serving, Justitia quantifies the true agent cost in a memory-centric manner. It also adopts a light-weight yet accurate method to predict agent costs. Finally, Justitia adopts a virtual-time based fair queuing algorithm to reduce the overall performance with guaranteed worst-case delay. We have implemented Justitia atop vLLM, and experimental results involving diverse agents show that it can substantially enhance the scheduling efficiency with fairness preserved.},
   author={Yang, Mingyan and Wang, Guanjie and Luo, Manqi and Liu, Yifei and Chen*, Chen and Zhao, Han and Feng, Yu and Chen, Quan and Guo, Minyi},
   booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-  pdf={2026_arxiv_justitia.pdf},
+  pdf={2026_neurips_justitia.pdf},
   year={2026},
 }
 
