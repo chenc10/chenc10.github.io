@@ -3,6 +3,34 @@
 
 @string{aps = {American Physical Society,}}
 
+@inproceedings{wang2027mossfs,
+  abbr={FAST},
+  title={MossFS: A Log-Structured File System on Cloud Object Storage for Billion-Scale Agent Sandboxes},
+  author={Wang, Tianze and Xu*, Jingwei and Tang, Guifeng and Chen*, Chen and Guo, Minyi and Yang, Guodong and Zhang, Liping},
+  booktitle={USENIX Conference on File and Storage Technologies},
+  year={2027}
+}
+
+@inproceedings{qiang2027plectra,
+  abbr={PPoPP},
+  title={Plectra: Scheduling Parallelism for Diffusion Transformer Serving},
+  author={Qiang, Xinwei and Hu, Yifan and Sun, Shixuan and Yang, Jing and Zhao, Han and Chen, Chen and Feng, Yu and Leng, Jingwen and Guo, Minyi},
+  booktitle={Proceedings of the ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming},
+  arxiv={2606.13501},
+  pdf={2026_arxiv_gfdit.pdf},
+  year={2027}
+}
+
+@article{huangfu2026coordroute,
+  abbr={Arxiv},
+  title={CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility},
+  abstract={Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU cluster. Most existing routers do not account for the total budget: each decides a request on its own, so per-request optima are not optimal overall. We advocate coordinated routing, which allocates the budget across requests to maximize its utility, their total satisfaction, along a predict-plan-rectify route: predict what each model would give and cost, plan the choice against later requests, and rectify it during generation. Each step faces a challenge: a request's gain from each model is uncertain before generation, later arrivals are unknown when a request must start, and observing answers during generation consumes the budget itself. CoordRoute addresses them with relative demand prediction, which compares candidate models through past requests that lead to the same routing choices; a lookahead solver, which charges each choice for what its compute could earn for later requests; and budget-aware runtime correction, which drops or upgrades in-flight requests at the same price, inspecting answers only when it pays off. On Azure Conversation and BurstGPT traces, CoordRoute improves total satisfaction by 18.72\% over the strongest existing router.},
+  author={Huangfu, Boning and Du, Boxiao and Chen*, Chen},
+  journal={arXiv preprint arXiv:2611.34161},
+  pdf={2026_arxiv_coordroute.pdf},
+  year={2026}
+}
+
 @article{wang2026grgaugetcc,
   abbr={TCC},
   title={Towards Resource-Efficient Training-as-a-Service by Exploiting Runtime Gradient Statistics},
@@ -91,16 +119,6 @@
 }
 
 
-@article{qiang2026gfdit,
-  abbr={Arxiv},
-  title={GF-DiT: Scheduling Parallelism for Diffusion Transformer Serving},
-  abstract={Diffusion Transformers (DiTs) have become the dominant architecture for image and video generation, creating growing demand for efficient DiT serving. Existing systems assign each request a fixed parallel configuration throughout its lifetime. However, DiT workloads exhibit substantial heterogeneity across requests, execution stages, and system conditions, making static parallelism inefficient and often leading to poor GPU utilization and degraded service quality. This paper argues that DiT serving should treat GPU parallelism as a first-class schedulable resource. We present GF-DiT, a policy-programmable runtime for elastic DiT serving that dynamically adapts the parallelism of running requests according to workload demands and service objectives. GF-DiT introduces an asynchronous execution abstraction that decomposes requests into independently schedulable trajectory tasks and enables online GPU reallocation. To make elastic parallelism practical, GF-DiT further proposes group-free collectives, a lightweight communication abstraction that supports low-overhead online formation and reconfiguration of arbitrary execution groups. We implement GF-DiT in vLLM-Omni and evaluate it on representative image and video diffusion workloads. Compared with fixed-pipeline execution with static parallelism, GF-DiT improves throughput by up to 6.01\$times\$, reduces mean latency by up to 95\%, lowers SLO violation rates by up to 90\%, and reduces communication-group setup overhead from 778 ms to approximately 60 \$μ\$s. Our code is available at https://github.com/SJTU-Liquid/GF-DiT.},
-  author={Qiang, Xinwei and Hu, Yifan and Sun, Shixuan and Yang, Jing and Zhao, Han and Chen, Chen and Feng, Yu and Leng, Jingwen and Guo, Minyi},
-  journal={arXiv preprint arXiv:2606.13501},
-  pdf={2026_arxiv_gfdit.pdf},
-  year={2026}
-}
-
 @article{wang2026mosaic,
   abbr={Arxiv},
   title={Mosaic: Towards Efficient Training of Multimodal Models with Spatial Resource Multiplexing},
@@ -113,8 +131,8 @@
 
 @article{du2026goodserve,
   abbr={Arxiv},
-  title={GoodServe: Towards High-Goodput Serving of Agentic LLM Inferences over Heterogeneous Resources},
-  abstract={Large Language Models (LLMs) play a critical role in emerging agentic applications, where the timely completion of each entire inference is critical. Meanwhile, agentic LLM inferences are increasingly served on heterogeneous GPUs in operator's resource pools. Therefore, it is crucial to route incoming inference requests to appropriate GPUs so that their end-to-end latency requirements are satisfied whenever possible, thereby achieving high goodput. In this paper, we propose GoodServe, a goodput-optimized serving system for agentic inferences over heterogeneous resources. GoodServe performs inference routing in a predict-and-rectify manner. It estimates the request output lengths as well as the GPU serving status in an accurate and also practical manner. Based on information from both the demand and resource sides, it then makes high-quality routing decisions using a just-enough instance selection heuristic. It also periodically monitors SLO-violation risks of active requests and triggers runtime request migrations to address unexpected dynamics. Our evaluations show that GoodServe improves goodput by up to 27.4\% over existing routing methods.},
+  title={GoodServe: Globally-coordinated Routing of Agentic LLM Inferences for High Goodput},
+  abstract={Agentic applications consume LLM inferences as complete outputs: a code patch or database query is useful only after its last token arrives. Their performance is thus measured by end-to-end deadline satisfaction and goodput, the number of inferences completed within their deadlines. In heterogeneous GPU pools, existing greedy routers favor the fastest or least-loaded instance, often wasting powerful GPUs on requests that could meet their deadlines on weaker ones. Maximizing goodput instead requires globally coordinated routing, informed by uncertain output lengths and dynamic instance performance. We present GoodServe, a goodput-oriented routing system that addresses these challenges through a predict-and-rectify design. A task-gated mixture-of-experts predictor estimates request output lengths, while an EMA-smoothed black-box estimator tracks queuing delays and per-token speeds, accounting for prefix-cache reuse. A just-enough policy routes each request to the weakest instance capable of meeting its deadline and rejects requests that cannot finish on time. Periodic risk checks trigger migration of endangered requests using token IDs, at 7-15 times lower cost than KV-cache transfer. On a four-GPU heterogeneous testbed with three agentic benchmarks, GoodServe achieves the highest goodput across all evaluated SLO levels, improving over the best existing router by up to 31.0\%. Its routing overhead remains 5 ms per request at 10,000 requests per second across 512 simulated instances.},
   author={Du, Boxiao and Huangfu, Boning and Luo, Yizhou and Chen*, Chen and Li, Zijun and Yu, Minchen and Fan, Xiaoyi and Guo, Minyi},
   journal={arXiv preprint arXiv:2605.16867},
   pdf = {2026_arxiv_goodserve.pdf},
