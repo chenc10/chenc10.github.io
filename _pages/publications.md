@@ -9,6 +9,8 @@ nav_order: 1
 
 <!-- _pages/publications.md -->
 
+<p style="font-size: 0.85rem; color: var(--global-text-color-light);">(<sup>*</sup> denotes the corresponding author; <span style="border-bottom: 1px solid;">underlined</span> names denote students I supervise.)</p>
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}

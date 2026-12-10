@@ -22,6 +22,7 @@
 | `_pages/about.md` | 首页个人简介；frontmatter 中的 `profile.more_info` 是办公室与邮箱 | 偶尔 |
 | `_layouts/about.liquid` | 首页的 **Teaching / Honors / Professional Services** 三段写死在这个布局文件里（不在 about.md）；课程按课程名合并、年份列在后面；论文奖也要同步加进 Honors | 偶尔 |
 | `_data/coauthorss.yml` | 合作者主页链接（见"已知问题"） | 偶尔 |
+| `_data/students.yml` | Team 页全部学生（含 Students Previously Mentored）的 "First Last" 名单，Publications 页据此给学生名字加下划线 | 随 Team 改 |
 | `_config.yml` | 站点配置：`announcements.limit: 15`（首页 News 条数）、`scholar`（bib 渲染）、`exclude` 列表 | 仅在明确要求时 |
 | `_layouts/`、`_includes/`、`_sass/`、`_plugins/`、`assets/css`、`assets/js` | 模板机制 | 不动 |
 | `.github/workflows/` | CI 与部署 | 不动 |
@@ -55,6 +56,7 @@
 - 必填字段：`abbr`（venue 缩写，如 `ASPLOS`、`OSDI`、`TPDS`、`Arxiv`，显示为左侧标签）、`title`、`author`、`booktitle`（会议）或 `journal`（期刊）、`year`。
 - `abbr={Arxiv}` 的条目会自动进入页面顶部的 Preprints 栏，其余进入 Refereed Papers；所以 arXiv 预印本的 `abbr` 必须严格写 `Arxiv`。
 - `author` 写 `Last, First and Last, First ...`；**通讯作者在姓后加星号**，如 `Chen*, Chen`，模板会显示星号。
+- **下划线规则（2026-12-10 起）**：作者名与 `_data/students.yml` 中某项完全一致（"First Last"）时加下划线，表示他指导的学生；他本人不再加下划线。逻辑在 `_layouts/bib.liquid` 的作者循环里（学生沿用 `.author > em` 的下划线样式）。Publications 页标题下有一行小字说明 * 与下划线的含义（`_pages/publications.md`）。bib 里学生名字的拼写须与 Team 页一致，否则不会被标出。
 - `year` 按**会议召开年份**填写（2026 年录用、2027 年召开的会议写 `2027`）。
 - `booktitle` 用全称，如 `Proceedings of the ACM International Conference on Architectural Support for Programming Languages and Operating Systems`；期刊条目用 `journal={ACM Transactions on Architecture and Code Optimization}`，可附 `volume` / `number` / `pages`。
 - `abstract={...}`：一段纯文本摘要，页面上显示为 ABS 按钮。特殊字符需转义（`\%`、`\&`、`\$`、`\#`、`\_`），不要含花括号和反斜杠命令。**新条目尽量补摘要**，来源优先级：出版社页面（IEEE Xplore 需用浏览器打开）> CVF/arXiv > 站内 PDF 抽取（需人工核对起止）。
@@ -70,8 +72,9 @@
 ### 3.3 Team（`_pages/Team.md`）
 
 - 手写 HTML，分组依次为 Faculty / Ph.D. Students / Master Students / Undergraduate Students / Students Previously Mentored。
+- **增删学生时同步改 `_data/students.yml`**（否则 Publications 页的下划线会漏标或误标）。
 - 每位成员一个 `col-lg-6` 卡片（两列布局）：照片 `/assets/img/<拼音全名>.jpg`（暂无照片用 `default.jpg`）、姓名加粗、入学时间（如 `Joined in 2023 Fall`；尚未入学的写 `To join in 2027 Fall`）、本科院校（如 `B.S. Sichuan University`）。新增成员复制相邻卡片改内容即可；毕业或离组的成员移到最后一组，按原样式补去向。
-- 照片尽量接近正方形，控制在 200 KB 以内。
+- 照片用竖幅长方形，与其他成员一致（多数为 5:7，即宽:高约 1:1.4，如 500×700），**不要裁成正方形**；控制在 200 KB 以内。
 
 ### 3.4 About（`_pages/about.md`）
 
