@@ -71,10 +71,11 @@
 
 @inproceedings{chen2026tetrisserve,
   abbr={NPC},
-  title={TetrisServe: Towards Efficient Serving of Agentic LLM Workflows with Demand-aware Routing},
+  title={TetrisServe: Towards Efficient Serving of Agentic LLM Workflows with Demand-Aware Routing},
   abstract={Agentic LLM workflows are increasingly adopted to automate complex tasks, in which each LLM request requires substantial computing and memory resources to execute. In typical service infrastructures with multiple parallel inference backends, request routing policies crucially affect the efficiency performance of the LLM workloads. Existing routing methods, lacking the information of request resource demands, commonly adopt naive heuristics like round-robin or least-load-first; due to the resource contention in either compute or memory-I/O on LLM backends, such methods often yield suboptimal serving efficiency. In this paper, we present TetrisServe, a request routing framework that exploits multi-resource demand information for efficiency LLM serving. TetrisServe first leverages the structural information of agentic LLM workflows to estimate the compute and memory demands of each LLM requests. It then matches the request demand vector and the instance resource vector in routing to fully multiplex the compute and memory resources of each LLM backend. TetrisServe is also aware to the potential request arrival bursts and adopts adaptive congestion mitigation for smooth serving. Evaluations show that TetrisServe improves throughput by up to 37\% over existing routing strategies.},
   author={Chen, Jinglin and Bao, Yichen and Luo, Yizhou and Gan, Zhenghao and Chen*, Chen and Yu, Minchen and Li, Zijun and Chen, Quan and Guo, Minyi},
   booktitle={Proceedings of the 22nd IFIP International Conference on Network and Parallel Computing},
+  pdf={2026_npc_tetrisserve.pdf},
   year={2026},
 }
 
