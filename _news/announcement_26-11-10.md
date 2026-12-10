@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers on LLM request routing, GoodServe and CoordRoute, are released on Arxiv.
+Two papers, CoordRoute on budget-aware LLM request routing and Chiron on LLM-empowered cache management for AI workloads, are released on Arxiv.
