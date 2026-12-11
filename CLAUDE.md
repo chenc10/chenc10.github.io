@@ -56,7 +56,7 @@
 - 必填字段：`abbr`（venue 缩写，如 `ASPLOS`、`OSDI`、`TPDS`、`Arxiv`，显示为左侧标签）、`title`、`author`、`booktitle`（会议）或 `journal`（期刊）、`year`。
 - `abbr={Arxiv}` 的条目会自动进入页面顶部的 Preprints 栏，其余进入 Refereed Papers；所以 arXiv 预印本的 `abbr` 必须严格写 `Arxiv`。
 - `author` 写 `Last, First and Last, First ...`；**通讯作者在姓后加星号**，如 `Chen*, Chen`，模板会显示星号。
-- **下划线规则（2026-12-10 起）**：作者名与 `_data/students.yml` 中某项完全一致（"First Last"）时加下划线，表示他指导的学生；他本人不再加下划线。逻辑在 `_layouts/bib.liquid` 的作者循环里（学生沿用 `.author > em` 的下划线样式）。Publications 页标题下有一行小字说明 * 与下划线的含义（`_pages/publications.md`）。bib 里学生名字的拼写须与 Team 页一致，否则不会被标出。
+- **下划线规则（2026-12-10 起）**：作者名与 `_data/students.yml` 中某项完全一致（"First Last"）时加下划线，表示他指导的学生；他本人不再加下划线。逻辑在 `_layouts/bib.liquid` 的作者循环里（学生沿用 `.author > em` 的下划线样式）。Publications 页标题下有一行小字说明 * 与下划线的含义（`_pages/publications.md`）。bib 里学生名字的拼写须与 Team 页一致，否则不会被标出。例外：已毕业的 Yifei Liu（刘亦飞）按他要求不加下划线，未列入 students.yml（2026-12-12）；其他 Previously Mentored 学生是否同样处理待他确认。
 - `year` 按**会议召开年份**填写（2026 年录用、2027 年召开的会议写 `2027`）。
 - `booktitle` 用全称，如 `Proceedings of the ACM International Conference on Architectural Support for Programming Languages and Operating Systems`；期刊条目用 `journal={ACM Transactions on Architecture and Code Optimization}`，可附 `volume` / `number` / `pages`。
 - `abstract={...}`：一段纯文本摘要，页面上显示为 ABS 按钮。特殊字符需转义（`\%`、`\&`、`\$`、`\#`、`\_`），不要含花括号和反斜杠命令。**新条目尽量补摘要**，来源优先级：出版社页面（IEEE Xplore 需用浏览器打开）> CVF/arXiv > 站内 PDF 抽取（需人工核对起止）。

@@ -1,6 +1,7 @@
 # Students listed on the Team page (_pages/Team.md, all student groups incl. Students Previously Mentored).
 # Written as "First Last" exactly as in papers.bib; these names are underlined on the Publications page.
 # Keep in sync with Team.md whenever a student is added or removed.
+# Exception: Yifei Liu (graduated) is not underlined, per Chen Chen (2026-12-12).
 - "Tianze Wang"
 - "Di Liu"
 - "Na Lyu"
@@ -30,7 +31,6 @@
 - "Renshu Ge"
 - "Ruicheng Zhao"
 - "Shuyi Wang"
-- "Yifei Liu"
 - "Wei Yu"
 - "Guanjie Wang"
 - "Mingyan Yang"
