@@ -418,6 +418,7 @@ We are dedicated to comprehending and exercising the intriguing system-designing
                 <div class="col-sm-9 col-lg-8 col-8 mt-1 mt-md-1">
                     <h4><b>Shuyi Wang</b></h4>
                     <span>CS Class-2025</span><br />
+                    <span>Joined in 2026 Fall</span><br />
                     <br />
                 </div>
             </div>
