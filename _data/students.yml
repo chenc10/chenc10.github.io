@@ -1,7 +1,8 @@
 # Students listed on the Team page (_pages/Team.md, all student groups incl. Students Previously Mentored).
 # Written as "First Last" exactly as in papers.bib; these names are underlined on the Publications page.
 # Keep in sync with Team.md whenever a student is added or removed.
-# Exception: Yifei Liu (graduated) is not underlined, per Chen Chen (2026-12-12).
+# Exception: Yifei Liu (graduated) is not listed here. Per Chen Chen (2026-12-15), his work before 2026 plus Hermes
+# stays underlined via the per-entry bib field underline_also={Yifei Liu} (liu2025ares, wang2025efficient, liu2026hermes).
 - "Tianze Wang"
 - "Di Liu"
 - "Na Lyu"

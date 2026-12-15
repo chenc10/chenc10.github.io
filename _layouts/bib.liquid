@@ -71,6 +71,8 @@
         {%- assign author_full_name = author.first | append: ' ' | append: author_last_name -%}
         {% if site.data.students contains author_full_name %}
           {% assign author_is_student = true %}
+        {% elsif entry.underline_also and entry.underline_also contains author_full_name %}
+          {% assign author_is_student = true %}
         {% endif %}
         {% assign coauthor_url = null %}
         {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
