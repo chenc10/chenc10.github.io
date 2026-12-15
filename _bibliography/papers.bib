@@ -60,6 +60,7 @@
 }
 
 @article{wang2026grgaugetcc,
+  underline_also={Yifei Liu},
   abbr={TCC},
   title={Towards Resource-Efficient Training-as-a-Service by Exploiting Runtime Gradient Statistics},
   abstract={The recent success of artificial intelligence motivates many non-professional users to train their own models; those users often resort to cloud training services (aka Training-as-a-Service), seeking to obtain an accurate model at a modest cost. To that end, properly setting up the learning rate and batch size is crucial. While various Hyper-parameter Optimization (HPO) methods have been proposed in that regard, they largely act based on heavy-weight validation signals, being inefficient in the overall cost. We find that the model training process can be viewed as a two-dimensional voting process---with gradients for different iterations and from different samples; moreover, to attain cost-efficient training is to ensure that the gradient redundancy is within a proper range---which we find is generic across diverse models. Based on that insight, we introduce GR-Gauge, a general method that gauges the gradient redundancy to instruct HPO decisions like configuration searching and trial termination. Moreover, to improve overall training efficiency in shared clusters, we extend GR-Gauge to be resource-aware, by choosing the most appropriate batch size allowed within the healthy range. Extensive experiments demonstrate that GR-Gauge can help attain near-optimal accuracy, with a time reduction of over 80\%; meanwhile, its resource-aware extension reduces the average job queuing time by 77\% in a shared GPU cluster.},
@@ -78,6 +79,7 @@
 }
 
 @inproceedings{gan2026sagesched,
+  underline_also={Yifei Liu},
   abbr={NeurIPS},
   title={SageSched: Efficient LLM Scheduling Confronting Demand Uncertainty and Hybridity},
   abstract={Efficient LLM inference scheduling is crucial for user experience. However, LLM inferences exhibit remarkable demand uncertainty (with unknown output length beforehand) and hybridity (being both compute and memory intensive). Existing LLM schedulers rely on simple heuristics or focus purely on compute resource, suffering suboptimal performance. In this work, we propose SageSched, an efficient LLM scheduler that properly handles demand uncertainty and hybridity of inference workloads. SageSched combines prompt contents with the past inference results to predict output-length distribution in a light-weight and also accurate manner. Meanwhile, it models the true service cost of an inference request with both compute and memory aspects considered. Finally, SageSched employs an uncertainty-aware scheduling policy that can yield the best overall efficiency given the request cost distributions. Testbed experiments over diverse setups confirm that SageSched can attain an efficiency improvement of over 28.7\%.},
@@ -88,6 +90,7 @@
 }
 
 @inproceedings{yang2026justitia,
+  underline_also={Yifei Liu},
   abbr={NeurIPS},
   title={Justitia: Fair and Efficient Scheduling of Task-parallel LLM Agents with Selective Pampering},
   abstract={LLM agents, which often comprise parallel inference tasks, are commonly adopted to solve real-world problems. When serving such task-parallel LLM agents in shared GPU servers, the scheduler is expected to attain fast agent completion with guaranteed worst-case performance. For that objective, our insight is to selectively pampering agents based on their completion order under idealized fair-sharing. We design Justitia, a fair and also efficient scheduler for task-parallel LLM agents. Noticing that memory is prevalently a bottleneck in LLM serving, Justitia quantifies the true agent cost in a memory-centric manner. It also adopts a light-weight yet accurate method to predict agent costs. Finally, Justitia adopts a virtual-time based fair queuing algorithm to reduce the overall performance with guaranteed worst-case delay. We have implemented Justitia atop vLLM, and experimental results involving diverse agents show that it can substantially enhance the scheduling efficiency with fairness preserved.},
@@ -181,6 +184,7 @@
 }
 
 @article{liu2026s,
+  underline_also={Yifei Liu},
   abbr={Arxiv},
   title={S-HPLB: Efficient LLM Attention Serving via Sparsity-Aware Head Parallelism Load Balance},
   abstract={With the increasing volumes of Large Language Models (LLMs) and the expanding context lengths, attention computation has become a key performance bottleneck in LLM serving. For fast attention computation, recent practices often parallelize the attention heads on multiple GPUs, and also widely adopt attention sparsification to reduce the computation amount -- which selectively computes a subset of attention pairs under a preset sparsity budget. In this paper, we notice that attention heads of an LLM model often exhibit heterogeneous-yet-stable sparsity elasticities, which motivates us to enforce head-adaptive sparsity budgets to attain better efficiency while preserving high inference quality. Yet, from the system aspect, with heterogeneous sparsity levels, attention computation time on different heads would be inconsistent, yielding cross-GPU resource bubbles under head-parallel deployment. To further minimize such bubbles, we propose a novel attention deployment strategy called Sparsity-aware Head-Parallel Load Balance (S-HPLB). Experiments on long-context benchmark show that, S-HPLB can achieve a \$2.88times\$ improvement in average attention computation latency without quality degradation.},
