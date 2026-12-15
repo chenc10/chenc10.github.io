@@ -116,7 +116,7 @@ git push origin master
 
 ## 6. 已知问题与待办
 
-- 尚无摘要的条目：`yu2026impeller`（ASPLOS'27，未公开）、`qiang2026fluxzk`（SC'26，未公开）；正式发表后补上。
+- 尚无摘要的条目：`yu2026impeller`（ASPLOS'27，未公开）、`qiang2026fluxzk`（SC'26，未公开）、`sui2027xlora`（NSDI'27，2026-12-15 加入，只有截图、摘要不全）；正式发表后补上。
 - `_bibliography/papers.bib` 中两条 IWQoS'24 条目共用 key `zuo2024pas`，需要改名区分。
 - News 提到但 bib 尚未收录的论文：SC'26（ZKP 合作论文）、ICPP'26、2026 年 5 月的 TACO 与两篇 IEEE JCC。
 - 模板读取的是 `_data/coauthors.yml`（当前为空文件），而合作者链接实际写在 `_data/coauthorss.yml`（多一个 s），因此论文页的合作者超链接目前未生效；是否合并两个文件需要确认。
