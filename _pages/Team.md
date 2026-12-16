@@ -265,7 +265,7 @@ We are dedicated to comprehending and exercising the intriguing system-designing
                     <img class="img-fluid rounded" src="/assets/img/yangxu.jpg" width="130px" alt="" title=""/>
                 </div>
                 <div class="col-sm-9 col-lg-8 col-8 mt-1 mt-md-1">
-                    <h4><b>Xu Yang</b></h4>
+                    <h4><a href="mailto:yangxu0361@163.com"><b>Xu Yang</b></a></h4>
                     <span>Joined in 2026 Fall (Co-supervised) </span> <br />
                     <span>B.S. Shanghai Dianji University</span> <br />
                     <span>SJTU-AntGroup Joint Program</span><br />
