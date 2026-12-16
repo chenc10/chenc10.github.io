@@ -57,6 +57,7 @@
 - `abbr={Arxiv}` 的条目会自动进入页面顶部的 Preprints 栏，其余进入 Refereed Papers；所以 arXiv 预印本的 `abbr` 必须严格写 `Arxiv`。
 - `author` 写 `Last, First and Last, First ...`；**通讯作者在姓后加星号**，如 `Chen*, Chen`，模板会显示星号。
 - **下划线规则（2026-12-10 起）**：作者名与 `_data/students.yml` 中某项完全一致（"First Last"）时加下划线，表示他指导的学生；他本人不再加下划线。逻辑在 `_layouts/bib.liquid` 的作者循环里（学生沿用 `.author > em` 的下划线样式）。Publications 页标题下有一行小字说明 * 与下划线的含义（`_pages/publications.md`）。bib 里学生名字的拼写须与 Team 页一致，否则不会被标出。例外：已毕业的 Yifei Liu（刘亦飞）不列入 students.yml；按他 2026-12-15 的要求，**主页上已有的他的工作除 Nebula 外都加下划线，此后新增的工作默认不加**，做法是在这几条 bib 里加字段 `underline_also={Yifei Liu}`（目前为 `liu2025ares`、`wang2025efficient`、`liu2026hermes`、`liu2026s`、`wang2026grgaugetcc`、`gan2026sagesched`、`yang2026justitia`；新条目不要加），`_layouts/bib.liquid` 会把该字段里的名字也按学生处理。其他已毕业学生如需类似处理，用同一字段。
+- **作者名与逗号之间不留空格（2026-12-17 起）**：`_layouts/bib.liquid` 作者循环里的 `{% %}` 标签全部带 `-` 去空白（`{%- ... -%}`），否则 assign、if 等标签之间的换行会在逗号前渲染出一个空格。往这个循环里加逻辑时保持同样写法；`{{- author.first }}` 与 `{{ author_last_html -}}` 之间的那个换行是名和姓之间的空格，不要去掉。
 - **星号只标他本人（2026-12-12 起）**：星号表示**陈晨本人是通讯作者**。他不是通讯作者的论文，不标任何星号（不体现别人的通讯身份），如 `liu2026nebula`。他与人共同通讯的论文，双方星号都保留（如 MossFS 的 `Xu*` + `Chen*`）。
 - `year` 按**会议召开年份**填写（2026 年录用、2027 年召开的会议写 `2027`）。
 - `booktitle` 用全称，如 `Proceedings of the ACM International Conference on Architectural Support for Programming Languages and Operating Systems`；期刊条目用 `journal={ACM Transactions on Architecture and Code Optimization}`，可附 `volume` / `number` / `pages`。
